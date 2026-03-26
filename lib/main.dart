@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:provider/provider.dart';
-import 'package:weather_app/home/homepage.dart';
+import 'package:weather_app/Screen/homepage.dart';
 import 'package:weather_app/providers/weatherprovider.dart';
 
 void main() async {
@@ -29,9 +29,7 @@ class MyApp extends StatelessWidget {
         return MaterialApp(
           title: 'Wheather',
           debugShowCheckedModeBanner: false,
-          theme: ThemeData(
-            colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-          ),
+          theme: ThemeData.light(),
           home: const Homepage(),
         );
       },
